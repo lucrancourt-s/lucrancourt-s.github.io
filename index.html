@@ -4,143 +4,174 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luc Rancourt | Game Design Portfolio</title>
-  <meta name="description" content="Game design portfolio of Luc Rancourt: games, 3D models, animations, level design, renders, UI design and scriptwriting.">
-
+  <meta name="description" content="Game design portfolio of Luc Rancourt: games, 3D models, animation, level design, renders, scriptwriting and UI.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <a class="site-title" href="#top">Luc Rancourt</a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#about">About / Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<header class="site-header">
+  <a class="brand" href="index.html">Luc Rancourt</a>
+  <nav aria-label="Main">
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-sub">
+        <a href="coding-games.html">Coding / Games</a>
+        <ul class="sub">
+          <li><a href="pastry-panic.html">Pastry Panic</a></li>
+          <li><a href="fading-light.html">Fading Light</a></li>
+          <li><a href="space-invaders.html">Space Invaders</a></li>
+          <li><a href="breakanoid.html">BreakAnoid</a></li>
+          <li><a href="pacman.html">PacMan (3D Horror)</a></li>
+          <li><a href="chroma-cubed.html">Chroma Cubed</a></li>
+          <li><a href="lux.html">Lux</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="3dmodels.html">3D Models</a>
+        <ul class="sub">
+          <li><a href="island.html">Island</a></li>
+          <li><a href="suni.html">Suni</a></li>
+          <li><a href="snakehead.html">SnakeHead</a></li>
+          <li><a href="mask.html">Mask</a></li>
+          <li><a href="guillotine.html">Guillotine</a></li>
+          <li><a href="cannon.html">Cannon</a></li>
+          <li><a href="wasp.html">Wasp</a></li>
+          <li><a href="pool-table.html">Pool Table</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="animations.html">Animations</a>
+        <ul class="sub">
+          <li><a href="basic-walk-cycle.html">Basic Walk Cycle</a></li>
+          <li><a href="ball-tail.html">Ball &amp; Tail</a></li>
+          <li><a href="stickman.html">Stickman (Onomatopuzzle)</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="capstone.html">The Golden Acorn</a>
+        <ul class="sub">
+          <li><a href="project-organizer.html">Project Organizer</a></li>
+          <li><a href="level-design-lead.html">Level Design Lead</a></li>
+          <li><a href="cutscenes.html">Cutscenes</a></li>
+          <li><a href="butterfly-guides.html">Butterfly Guides</a></li>
+          <li><a href="mushroom-animation-collision.html">Mushroom Animation / Collision</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="#work">More</a>
+        <ul class="sub">
+          <li><a href="level-design.html">Level Design</a></li>
+          <li><a href="renders.html">Renders</a></li>
+          <li><a href="photo-manipulations.html">Photo Manipulations</a></li>
+          <li><a href="ui-design.html">UI Design</a></li>
+          <li><a href="scriptwriting.html">Scriptwriting</a></li>
+          <li><a href="about-contact.html">About / Contact</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
 
-  <main id="top">
+<main>
 
-    <section class="hero">
-      <div class="hero-inner">
-        <h1>Luc Rancourt</h1>
-        <p>Game design portfolio: games, 3D models, animation, level design and more.</p>
-        <a class="button stone" href="#work">See my work</a>
-      </div>
+  <!-- HERO: put your illustration at images/hero.jpg -->
+  <section class="hero">
+    <div class="hero-art" role="img" aria-label="Turquoise pool beneath giant vine-wrapped trees and waterfalls"></div>
+    <div class="hero-text">
+      <h1>Luc Rancourt</h1>
+      <p class="lede">Game design portfolio: games, 3D models, animation, level design and writing.</p>
+      <a class="button" href="#work">See my work</a>
+    </div>
+  </section>
 
-      <div class="ripples" aria-hidden="true">
-        <span></span><span></span><span></span>
-        <div class="spark"></div>
-      </div>
-    </section>
+  <!-- WORK -->
+  <section id="work" class="work">
+    <h2>My work</h2>
+    <p class="note">Some pages work best on a larger screen.</p>
 
-    <section class="section" id="work">
-      <h2>My Work</h2>
-      <p class="lede">Pick a category to dive in.</p>
+    <ul class="grid">
+      <li class="slab">
+        <a href="coding-games.html">
+          <span class="ledge thumb t1"><img src="images/coding-games.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Coding / Games</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="animations.html">
+          <span class="ledge thumb t2"><img src="images/animations.gif" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Animations</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="level-design.html">
+          <span class="ledge thumb t3"><img src="images/level-design.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Level Design</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="renders.html">
+          <span class="ledge thumb t4"><img src="images/renders.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Renders &amp; Cinematics</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="scriptwriting.html">
+          <span class="ledge thumb t5"><img src="images/scriptwriting.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Scriptwriting</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="3dmodels.html">
+          <span class="ledge thumb t6"><img src="images/3d-models.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">3D Models</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="capstone.html">
+          <span class="ledge thumb t7"><img src="images/capstone.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Capstone: The Golden Acorn</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="ui-design.html">
+          <span class="ledge thumb t8"><img src="images/ui-design.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">UI Design</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="photo-manipulations.html">
+          <span class="ledge thumb t9"><img src="images/photo-manipulations.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">Photo Manipulations</span>
+        </a>
+      </li>
+      <li class="slab">
+        <a href="about-contact.html">
+          <span class="ledge thumb t10"><img src="images/about.png" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="curtain" aria-hidden="true"></span>
+          <span class="label">About / Contact</span>
+        </a>
+      </li>
+    </ul>
+  </section>
 
-      <ul class="grid">
+</main>
 
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_f3f41fd6e5914c6aaa65e8149d6dd0f5~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/coding-games">Coding / Games</a></h3>
-            <ul class="subpages">
-              <li>Pastry Panic</li><li>Fading Light</li><li>Space Invaders</li><li>BreakAnoid</li>
-              <li>PacMan (3D Horror)</li><li>Chroma Cubed</li><li>Lux</li>
-            </ul>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_df0b96006e234d36b3ff77cf61beda18~mv2.gif" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/animations">Animations</a></h3>
-            <ul class="subpages">
-              <li>BasicWalkCycle</li><li>Ball &amp; Tail</li><li>Stickman (Onomatopuzzle)</li>
-            </ul>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_a51dacef396a44d7bf788945c6cba2eb~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/level-design">Level Design</a></h3>
-            <ul class="subpages">
-              <li>Kirby</li><li>Metroid</li><li>Kill The Lights</li>
-            </ul>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_b9c85e662d704cb8a168308dd6991cda~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/renders">Renders &amp; Cinematics</a></h3>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_e6f188c7b86c415c8ae64ce62be3b65b~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/scriptwriting">Scriptwriting</a></h3>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_dc752bea4424409585f7ee9a8c381c06~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/3dmodels">3D Models</a></h3>
-            <ul class="subpages">
-              <li>Island</li><li>Suni</li><li>SnakeHead</li><li>Mask</li>
-              <li>Guillotine</li><li>Cannon</li><li>Wasp</li><li>Pool Table</li>
-            </ul>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_ed5b171317c544f7afb4742dbd344220~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/capstone-the-golden-acorn">Capstone: The Golden Acorn</a></h3>
-            <ul class="subpages">
-              <li>Project Organizer</li><li>Level Design Lead</li><li>Cutscenes</li>
-              <li>Butterfly Guides</li><li>Mushroom Animation / Collision</li>
-            </ul>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_cf2b4ba40a2546108875659c11e63cdb~mv2.png" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/ui-design">UI Design</a></h3>
-          </article>
-        </li>
-
-        <li>
-          <article class="card stone">
-            <div class="thumb"><img src="https://static.wixstatic.com/media/9fbad2_def5c531e1d142309d2da122201062ea~mv2.jpg" alt="" loading="lazy"></div>
-            <h3><a href="https://lucrancourt0038.wixsite.com/luc-rancourt/photo-manipulations">Photo Manipulations</a></h3>
-          </article>
-        </li>
-
-      </ul>
-    </section>
-
-    <section class="section" id="about">
-      <div class="about stone">
-        <h2>About / Contact</h2>
-        <p>Write a short introduction here: who you are, what you design, and what you're looking for.</p>
-        <p>Get in touch: <a href="mailto:you@example.com">you@example.com</a></p>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    &copy; 2024 by Luc Rancourt. All rights reserved.
-  </footer>
+<footer class="site-footer">
+  <div class="pool" aria-hidden="true"></div>
+  <p>&copy; 2024 Luc Rancourt. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
